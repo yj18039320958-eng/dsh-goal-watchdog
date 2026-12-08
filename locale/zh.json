@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Goal 自动续跑",
+    "description": "在设置中列出带 Goal 的会话并按会话开启保护。受保护会话停止且 Goal 尚未完成时，自动调用 goals.resume 继续运行；已完成或轮次耗尽的 Goal 不会续跑。",
+    "detail": "docs/DETAIL.md"
+  }
+}

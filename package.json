@@ -1,0 +1,66 @@
+{
+  "name": "dsh-goal-watchdog",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Per-session Goal Watchdog with a Settings session picker.",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./typert": "./typert.host.js",
+    "./methods": "./methods.js",
+    "./watchdog": "./watchdog.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "watchdog.js",
+    "client.js",
+    "typert.host.js",
+    "methods.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-api-remotes",
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-settings"
+      ]
+    }
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "license": "MIT",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "goal",
+    "watchdog",
+    "automation"
+  ],
+  "engines": {
+    "dsh": ">=0.2.2-rc.5"
+  },
+  "author": "yj18039320958-eng",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yj18039320958-eng/dsh-goal-watchdog.git"
+  },
+  "homepage": "https://github.com/yj18039320958-eng/dsh-goal-watchdog#readme",
+  "bugs": {
+    "url": "https://github.com/yj18039320958-eng/dsh-goal-watchdog/issues"
+  }
+}

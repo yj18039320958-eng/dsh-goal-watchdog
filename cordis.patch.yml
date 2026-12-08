@@ -1,0 +1,5 @@
+- insert:
+    - id: dsh-goal-watchdog
+      name: 'dsh-goal-watchdog'
+      config:
+        protectedSessionIds: []

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Goal Watchdog",
+    "description": "Adds a Settings picker for Goal-bearing sessions. When a protected session stops before its Goal is complete, the watchdog calls goals.resume automatically; completed Goals and exhausted round budgets are left alone.",
+    "detail": "docs/DETAIL.md"
+  }
+}
