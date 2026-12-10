@@ -1,9 +1,11 @@
-# Draft for DeepSeaHQ/awesome-dsh-plugin PR.
-# Replace yj18039320958-eng with the real GitHub owner/repo before submitting.
+﻿# Catalog entry for DeepSeaHQ/awesome-dsh-plugin.
 # Submit as: data/plugins/yj18039320958-eng__dsh-goal-watchdog.yml
+# One file per plugin, no comments in the submitted copy.
 url: https://github.com/yj18039320958-eng/dsh-goal-watchdog
 name: yj18039320958-eng/dsh-goal-watchdog
-category: tools
+category: workflow
 description:
-  en: 'Adds a Settings page to protect Goal-bearing sessions and automatically resumes protected live sessions after a non-complete idle stop.'
-  zh: '在设置页中选择带 Goal 的会话进行保护；受保护会话在非完成停止后自动续跑，已完成 Goal 不会续跑。'
+  en: 'Protects chosen Goal sessions from a Settings page and resumes a protected live session automatically after a non-complete idle stop, so a Goal keeps running without a manual nudge.'
+  zh: '鍦ㄨ缃〉涓€夋嫨瑕佷繚鎶ょ殑 Goal 浼氳瘽锛涘彈淇濇姢涓斾粛鍦ㄨ繍琛岀殑浼氳瘽鍦ㄩ潪瀹屾垚鍋滄鍚庤嚜鍔ㄧ画璺戯紝宸插畬鎴愭垨杞鑰楀敖鐨?Goal 涓嶄細琚画璺戙€?
+icon: https://raw.githubusercontent.com/yj18039320958-eng/dsh-goal-watchdog/master/assets/icon-180.png
+tarball: https://github.com/yj18039320958-eng/dsh-goal-watchdog/releases/latest/download/dsh-goal-watchdog.tgz
