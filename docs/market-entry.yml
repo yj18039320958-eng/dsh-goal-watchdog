@@ -1,11 +1,10 @@
-﻿# Catalog entry for DeepSeaHQ/awesome-dsh-plugin.
-# Submit as: data/plugins/yj18039320958-eng__dsh-goal-watchdog.yml
-# One file per plugin, no comments in the submitted copy.
+# Catalog entry source for awesome-dsh-plugin (submit as data/plugins/yj18039320958-eng__dsh-goal-watchdog.yml).
+# The submitted copy carries no comments: everything in that YAML is data.
 url: https://github.com/yj18039320958-eng/dsh-goal-watchdog
 name: yj18039320958-eng/dsh-goal-watchdog
 category: workflow
 description:
   en: 'Protects chosen Goal sessions from a Settings page and resumes a protected live session automatically after a non-complete idle stop, so a Goal keeps running without a manual nudge.'
-  zh: '鍦ㄨ缃〉涓€夋嫨瑕佷繚鎶ょ殑 Goal 浼氳瘽锛涘彈淇濇姢涓斾粛鍦ㄨ繍琛岀殑浼氳瘽鍦ㄩ潪瀹屾垚鍋滄鍚庤嚜鍔ㄧ画璺戯紝宸插畬鎴愭垨杞鑰楀敖鐨?Goal 涓嶄細琚画璺戙€?
+  zh: '在设置页中选择要保护的 Goal 会话；受保护且仍在运行的会话在非完成停止后自动续跑，已完成或轮次耗尽的 Goal 不会被续跑。'
 icon: https://raw.githubusercontent.com/yj18039320958-eng/dsh-goal-watchdog/master/assets/icon-180.png
 tarball: https://github.com/yj18039320958-eng/dsh-goal-watchdog/releases/latest/download/dsh-goal-watchdog.tgz
